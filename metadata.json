@@ -1,0 +1,5 @@
+{
+  "name": "KI Kurs: Prompting",
+  "description": "Eine interaktive Web-Anwendung, die die Kunst des Promptings für künstliche Intelligenz lehrt. Nutzer können verschiedene Prompt-Techniken lernen und sie live in einem integrierten Playground mit der Gemini API ausprobieren.",
+  "requestFramePermissions": []
+}
